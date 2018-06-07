@@ -57,3 +57,5 @@
 * GET
   * Response {query_string_params: customer_id, limit}
     > [{"subscription":{"id":"1mkVvobQu***vKrJq","customer_id":"5a8ec4851b****57a056","plan_id":"ec6e45**-**20-4a4b-bf00-86deb3f0c89c","plan_quantity":1,"plan_unit_price":99900,"billing_period":12,"billing_period_unit":"month"},"customer":{"id":"5a8ec48****00125***56","first_name":"Ekta","last_name":"Chadha","email":"ektakaur@officebrain.com","auto_collection":"on","payment_method":{"object":"payment_method","type":"card","reference_id":"cus_Cz***Ew3HH****vXzmWE***7NQT","gateway":"stripe","status":"valid"},"promotional_credits":0,"refundable_credits":0,"excess_payments":0,"unbilled_charges":0,"preferred_currency_code":"USD"},"card":{"status":"valid","gateway":"stripe","iin":"4**242","last4":"42**","card_type":"**sa","funding_type":"credit","expiry_month":2,"expiry_year":2021,"issuing_country":"US","object":"card","masked_number":"************4242","customer_id":"5a8ec485***5001257a056","payment_source_id":"pm_2***c9CqQuBRE***sF"}}]
+
+### Customer
