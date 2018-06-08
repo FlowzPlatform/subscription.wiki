@@ -59,3 +59,78 @@
     > [{"subscription":{"id":"1mkVvobQu***vKrJq","customer_id":"5a8ec4851b****57a056","plan_id":"ec6e45**-**20-4a4b-bf00-86deb3f0c89c","plan_quantity":1,"plan_unit_price":99900,"billing_period":12,"billing_period_unit":"month"},"customer":{"id":"5a8ec48****00125***56","first_name":"Ekta","last_name":"Chadha","email":"ektakaur@officebrain.com","auto_collection":"on","payment_method":{"object":"payment_method","type":"card","reference_id":"cus_Cz***Ew3HH****vXzmWE***7NQT","gateway":"stripe","status":"valid"},"promotional_credits":0,"refundable_credits":0,"excess_payments":0,"unbilled_charges":0,"preferred_currency_code":"USD"},"card":{"status":"valid","gateway":"stripe","iin":"4**242","last4":"42**","card_type":"**sa","funding_type":"credit","expiry_month":2,"expiry_year":2021,"issuing_country":"US","object":"card","masked_number":"************4242","customer_id":"5a8ec485***5001257a056","payment_source_id":"pm_2***c9CqQuBRE***sF"}}]
 
 ### Customer
+[https://api.flowzdigital.com/subscription/cb-customer](https://api.flowzdigital.com/subscription/cb-customer) { headers: authorization }
+
+* GET
+  * Response {params: customer_id}
+    > {"customer":{"id":"5ae00****3a52971","first_name":"Faizan","last_name":"Saiyed","email":"fsa**ed@yopmail.com","auto_collection":"on","net_term_days":0,"allow_direct_debit":false,"created_at":1528352911,"taxability":"taxable","updated_at":1528352912,"resource_version":1*83*291*40,"deleted":false,"object":"customer","card_status":"valid","primary_payment_source_id":"pm_2smo**G*T*KVo2","payment_method":{"object":"payment_method","type":"card","reference_id":"cus_D0IC*7hat*2K/card_1*aH*IJPvXzm*3FZKszsxV","gateway":"stripe","status":"valid"},"promotional_credits":0,"refundable_credits":0,"excess_payments":0,"unbilled_charges":0,"preferred_currency_code":"USD"},"card":{"status":"valid","gateway":"stripe","iin":"424242","last4":"4242","card_type":"visa","funding_type":"credit","expiry_month":2,"expiry_year":2020,"issuing_country":"US","object":"card","masked_number":"************4242"}}
+
+### User Subscription
+[https://api.flowzdigital.com/subscription/user-subscription](https://api.flowzdigital.com/subscription/user-subscription)
+
+* GET 
+  * Response 
+    >  {
+            "createdAt": "2018-06-07T06:28:33.978Z",
+            "details": {
+                "crm": {
+                    "contacts": {
+                        "create": 0,
+                        "find": 0,
+                        "get": 0,
+                        "remove": 0,
+                        "update": 0
+                    },
+                    "settings": {
+                        "create": 0
+                    }
+                },
+                "uploader": {
+                    "uploader": {
+                        "create": 1
+                    }
+                },
+                "webbuilder": {
+                    "address-book": {
+                        "create": 0,
+                        "find": 0,
+                        "get": 0,
+                        "patch": 0
+                    },
+                    "delete-service": {
+                        "remove": 1
+                    },
+                    "myorders": {
+                        "create": 1,
+                        "find": 0,
+                        "get": 0
+                    },
+                    "subscribed-websites-data": {
+                        "get": 1
+                    },
+                    "subscription-websites": {
+                        "find": 1,
+                        "get": 1
+                    }
+                }
+            },
+            "expiredOn": "2019-06-07T06:28:31+00:00",
+            "id": "dfcde232-e5e9-4a7a-8072-b9c82f523527",
+            "name": "Premium Plus",
+            "plan_id": "ec6e4556-1520-4a4b-bf00-86deb3f0c89c",
+            "price": 999,
+            "sub_id": "5ae00ccca93fff0013a52971",
+            "time_unit": "month",
+            "trans_id": [
+                {
+                    "applied_amount": 99900,
+                    "applied_at": 1528352913,
+                    "txn_amount": 99900,
+                    "txn_date": 1528352913,
+                    "txn_id": "txn_2smoc98OQuGT4DBVo5",
+                    "txn_status": "success"
+                }
+            ],
+            "userId": "5ae00ccca93fff0013a52971",
+            "validity": 12
+        }
