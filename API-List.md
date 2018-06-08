@@ -62,14 +62,14 @@
 [https://api.flowzdigital.com/subscription/cb-customer](https://api.flowzdigital.com/subscription/cb-customer) { headers: authorization }
 
 * GET
-  * Response {params: customer_id}
+  * Response { params: customer_id }
     > {"customer":{"id":"5ae00****3a52971","first_name":"Faizan","last_name":"Saiyed","email":"fsa**ed@yopmail.com","auto_collection":"on","net_term_days":0,"allow_direct_debit":false,"created_at":1528352911,"taxability":"taxable","updated_at":1528352912,"resource_version":1*83*291*40,"deleted":false,"object":"customer","card_status":"valid","primary_payment_source_id":"pm_2smo**G*T*KVo2","payment_method":{"object":"payment_method","type":"card","reference_id":"cus_D0IC*7hat*2K/card_1*aH*IJPvXzm*3FZKszsxV","gateway":"stripe","status":"valid"},"promotional_credits":0,"refundable_credits":0,"excess_payments":0,"unbilled_charges":0,"preferred_currency_code":"USD"},"card":{"status":"valid","gateway":"stripe","iin":"424242","last4":"4242","card_type":"visa","funding_type":"credit","expiry_month":2,"expiry_year":2020,"issuing_country":"US","object":"card","masked_number":"************4242"}}
 
 ### User Subscription
-[https://api.flowzdigital.com/subscription/user-subscription](https://api.flowzdigital.com/subscription/user-subscription)
+[https://api.flowzdigital.com/subscription/user-subscription](https://api.flowzdigital.com/subscription/user-subscription) { headers: authorization }
 
 * GET 
-  * Response 
+  * Response
     >  {
             "createdAt": "2018-06-07T06:28:33.978Z",
             "details": {
@@ -99,18 +99,6 @@
                     },
                     "delete-service": {
                         "remove": 1
-                    },
-                    "myorders": {
-                        "create": 1,
-                        "find": 0,
-                        "get": 0
-                    },
-                    "subscribed-websites-data": {
-                        "get": 1
-                    },
-                    "subscription-websites": {
-                        "find": 1,
-                        "get": 1
                     }
                 }
             },
